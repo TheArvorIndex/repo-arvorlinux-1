@@ -67,7 +67,7 @@ deb : xpadneo-dkms-0.9.8_amd64.deb
 {
 group issue-files
 sha256 : 3c99f37b2d9d69b18db72281987470e83af250d7f179bf22b531d78ea0ba68bf
-deb : issue-files_12_amd64.deb
+deb : issue-files_12.1_amd64.deb
 required : true
 }
 
