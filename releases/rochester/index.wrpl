@@ -1,0 +1,69 @@
+index.start
+
+{
+group index
+repository_name : Rochester
+maintainer : The Arvor Project
+}
+
+{
+group arvor-plymouth-theme
+sha256 : 6f2359653fbce3a20f672aae4df1160339b87d71d7bbd6f6c44d53b3cdb31693
+deb : arvor-plymouth-theme_0.1.27_all.deb
+required : true
+}
+
+{
+group desktop_base
+sha256 : 14fa5ed7fba03622d5dffb78329780fb7afc8d526706f93e9c9ee4d9b7b18e79
+deb : desktop_base_13_all.deb
+required: true
+}
+
+{
+group nflxs
+sha256 : ea37b4f54ea14ac0330d6768b17a63822df929784d3d19b9a9c4a796a81650d7
+deb : nflxs_0.28-1_amd64.deb
+required : true
+}
+
+{
+group ryzenadj
+sha256 : 139db7cda698c2169ff34d14d813a2ec084768dad173841c5676cec1b2a26878
+deb : ryzenadj_0.17.0_amd64.deb
+}
+
+{
+group tocafetch
+sha256 : 8c04f8c7f7fe2502b6779beead52634c35f72097dc596cec3d77acf6289b0b2f
+deb : tocafetch_3.1-1_amd64.deb
+}
+
+{
+group weld
+sha256 : 3608290a9b93a5127bfa1f707f1e76b0721000a55bcdbef59093cc59bfa0a985
+deb : weld_6.4.0_amd64.deb
+required : true
+}
+
+{
+group xpadneo
+sha256 : 5aeee4d775ec81783b17784772f4567da2d3eeb0a562f46f389db348088fce7c
+deb : xpadneo-dkms-0.9.8_amd64.deb
+}
+
+{
+group issue-files
+sha256 : 7e54aa8102f5bb679be00d5b7d96793b5d2c14b0ff87a310ba933184920f5a25
+deb : issue-files_13_amd64.deb
+required : true
+}
+
+{
+group gslsm
+sha256 : 206b9f211f5736bfd9aa65142f16fdf116dfa014ae2959407527c7f3508486c5
+deb : gslsm_0.1.0_amd64.deb
+required : true
+}
+
+index.end
