@@ -41,7 +41,7 @@ deb : tocafetch_3.1-1_amd64.deb
 
 {
 group weld
-sha256 : 57e91a49dba3b3f92f966b6c9943003a97ff776aa5510af8fbd2ed057c972de5
+sha256 : 1a393979e13bbd755e2b28638c86511cb321b5285d7361b101919c6889d79156
 deb : weld_6.4.1_amd64.deb
 required : true
 }
