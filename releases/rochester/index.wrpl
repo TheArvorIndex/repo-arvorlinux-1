@@ -41,7 +41,7 @@ deb : tocafetch_3.1-1_amd64.deb
 
 {
 group weld
-sha256 : 1a393979e13bbd755e2b28638c86511cb321b5285d7361b101919c6889d79156
+sha256 : 1005d1ca982588e2f894108db10e1d7bc39c3877a2a03a08e5fd8975ab11d084
 deb : weld_6.4.1_amd64.deb
 required : true
 }
@@ -63,6 +63,13 @@ required : true
 group gslsm
 sha256 : 206b9f211f5736bfd9aa65142f16fdf116dfa014ae2959407527c7f3508486c5
 deb : gslsm_0.1.0_amd64.deb
+required : true
+}
+
+{
+group arvorlinux-keyring
+sha256 : f6a86038805eb9cfd1ac26204df618b32230faa731cb870f30cc0c224b325998
+deb : arvorlinux-keyring_2026.12_all.deb
 required : true
 }
 
