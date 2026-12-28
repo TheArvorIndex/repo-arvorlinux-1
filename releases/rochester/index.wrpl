@@ -22,7 +22,7 @@ required: true
 
 {
 group nflxs
-sha256 : ea37b4f54ea14ac0330d6768b17a63822df929784d3d19b9a9c4a796a81650d7
+sha256 : c08f0af29669a6c3aed022a0bb52b41db6975e1320f60b465cd8727f499fd81b
 deb : nflxs_0.28-1_amd64.deb
 required : true
 }
