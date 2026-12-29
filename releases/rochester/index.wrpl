@@ -8,8 +8,8 @@ maintainer : The Arvor Project
 
 {
 group arvor-plymouth-theme
-sha256 : 6f2359653fbce3a20f672aae4df1160339b87d71d7bbd6f6c44d53b3cdb31693
-deb : arvor-plymouth-theme_0.1.27_all.deb
+sha256 : e4b09b02bc58acdbeb165dc7a617c35bf3ed20bfdebed8556ea19ad25707bc83
+deb : arvor-plymouth-theme_0.1.29_all.deb
 required : true
 }
 
